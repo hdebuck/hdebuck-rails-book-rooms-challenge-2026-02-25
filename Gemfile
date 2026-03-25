@@ -77,7 +77,6 @@ group :test do
   gem "selenium-webdriver", "4.8.6"
   gem "webdrivers"
   gem "factory_bot_rails"
-  gem "faker"
   gem "rspec-rails"
 end
 

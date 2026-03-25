@@ -1,1 +1,18 @@
-// Specific CSS for your home-page
+.banner {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=1400");
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  color: white;
+
+  h1 {
+    font-size: 3rem;
+    font-weight: 700;
+  }
+
+  p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+  }
+}
